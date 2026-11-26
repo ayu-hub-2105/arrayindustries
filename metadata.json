@@ -1,0 +1,6 @@
+{
+  "name": "Array Industries",
+  "description": "Array Industries LLP — Professional laminate cleaning formulations, adhesive mark removers, fire-retardant wood treatments, and powdered resin technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
